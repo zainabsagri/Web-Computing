@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>BookVerse - Online Book Store</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #f8faf6;
+    color: #333;
+    padding: 20px;
+  }
+  header {
+    background: linear-gradient(90deg, #1b4332, #ffba08);
+    color: white;
+    padding: 18px 25px;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: 35px;
+    box-shadow: 0 4px 10px rgba(27, 67, 50, 0.3);
+  }
+  header h1 {
+    font-size: 2rem;
+    letter-spacing: 1px;
+  }
+  header p {
+    margin-top: 6px;
+    font-size: 1rem;
+    opacity: 0.9;
+  }
+
+  .book-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+  }
+  .book {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+  .book:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 18px rgba(255, 186, 8, 0.3);
+  }
+  .book img {
+    max-width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 12px;
+  }
+  .book h3 {
+    font-size: 1.15rem;
+    color: #1b4332;
+    margin-bottom: 6px;
+  }
+  .book p.author {
+    color: #666;
+    font-style: italic;
+    margin-bottom: 10px;
+  }
+  .book p.price {
+    font-weight: bold;
+    color: #e76f51;
+    font-size: 1.1rem;
+  }
+
+  footer {
+    margin-top: 45px;
+    text-align: center;
+    color: #777;
+    font-size: 0.95rem;
+    padding-top: 10px;
+  }
+
+  /* Responsive design */
+  @media (max-width: 600px) {
+    header h1 {
+      font-size: 1.6rem;
+    }
+    .book img {
+      height: 180px;
+    }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>BookVerse</h1>
+  <p>Your Online Destination for Bestselling Books</p>
+</header>
+
+<main>
+  <section class="book-list">
+
+    <article class="book">
+      <img src="https://m.media-amazon.com/images/I/81iqZ2HHD-L.jpg" alt="Harry Potter Book" />
+      <h3>Harry Potter and the Sorcerer’s Stone</h3>
+      <p class="author">by J.K. Rowling</p>
+      <p class="price">$12.49</p>
+    </article>
+
+    <article class="book">
+      <img src="https://m.media-amazon.com/images/I/81vpsIs58WL._AC_UF1000,1000_QL80_.jpg" alt="Love You Forever Book" />
+      <h3>Love You Forever</h3>
+      <p class="author">by Robert Munsch</p>
+      <p class="price">$14.99</p>
+    </article>
+
+    <article class="book">
+      <img src="https://m.media-amazon.com/images/I/71aG+xDKSYL._AC_UF1000,1000_QL80_.jpg" alt="The 48 Laws of Power Book" />
+      <h3>The 48 Laws of Power</h3>
+      <p class="author">by Robert Greene</p>
+      <p class="price">$9.49</p>
+    </article>
+
+    <article class="book">
+  <img src="https://m.media-amazon.com/images/I/91bYsX41DVL._AC_UF1000,1000_QL80_.jpg" alt="Atomic Habits Book" />
+  <h3>Atomic Habits</h3>
+  <p class="author">by James Clear</p>
+  <p class="price">$12.49</p>
+</article>
+
+  </section>
+</main>
+
+<footer>
+  © 2025 BookVerse | Designed by Samreen. All rights reserved.
+</footer>
+</body>
+</html>
